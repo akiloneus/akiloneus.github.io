@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>リソース on ケッサリア</title><link>https://akiloneus.github.io/ja/resources/</link><description>Recent content in リソース on ケッサリア</description><generator>Hugo</generator><language>ja-JP</language><lastBuildDate>Mon, 14 Sep 2026 00:00:00 +0800</lastBuildDate><atom:link href="https://akiloneus.github.io/ja/resources/index.xml" rel="self" type="application/rss+xml"/><item><title>SiNiSistar2 HeatSeekar - 快適化Mod</title><link>https://akiloneus.github.io/ja/resources/sinisistar2-heatseekar-mod/</link><pubDate>Mon, 14 Sep 2026 00:00:00 +0800</pubDate><guid>https://akiloneus.github.io/ja/resources/sinisistar2-heatseekar-mod/</guid><description>&lt;p&gt;SiNiSistar2 HeatSeekar Modは、SiNiSistar2（&lt;a href="https://www.dlsite.com/maniax/work/=/product_id/RJ01169914.html"&gt;DLsite&lt;/a&gt; / &lt;a href="https://store.steampowered.com/app/4466620/SiNiSistar_2/"&gt;Steam&lt;/a&gt;）をより快適に遊ぶための無料Modです。マウスボタンの直接割り当て、マウスによるメニュー操作、画面設定の改善などに対応しています。&lt;/p&gt;
+&lt;p&gt;すぐに使いたい方は&lt;a href="https://akiloneus.github.io/ja/resources/sinisistar2-heatseekar-mod/#download"&gt;&lt;strong&gt;ダウンロード&lt;/strong&gt;&lt;/a&gt;へどうぞ。&lt;/p&gt;
+&lt;h2 id="intro"&gt;はじめに&lt;/h2&gt;
+&lt;p&gt;ナメクジ仲間の皆さん、こんにちは。&lt;/p&gt;
+&lt;p&gt;SiNiSistar2がSteamで発売され、私がModernization Mod Packを公開してから数か月が経ちました。その間、トリビュート同人ゲーム「ラビアン」や、いくつかの別のプロジェクトに取り組んでいました。今ご覧になっているこのサイトも、その一つです。&lt;/p&gt;
+&lt;p&gt;最近ふと、以前のModパックにあった便利な機能をゲーム標準のメニューに組み込む、新しいModを作ろうと思い立ちました。あわせて、以前のModで使っていたキー変換を介する方式に代えて、ゲームがマウスボタンの入力を直接扱えるようにしました。&lt;/p&gt;
+&lt;p&gt;私のModを使ってくださってありがとうございます。楽しんでいただけたらうれしいです！&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;ここに書いてよいのかわかりませんが、私の一番の願いは、SiNiSistarシリーズを制作する同人サークルウーの皆さん、特にデザイナーのねんないさんに気づいてもらい、認めてもらうことです。&lt;/p&gt;
+&lt;p&gt;引き続き精進してまいります、ねんないさん！&lt;/p&gt;
+&lt;h2 id="features"&gt;機能&lt;/h2&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;&amp;gt; 今後、さらに便利な機能を追加するかもしれません。
+&lt;/code&gt;&lt;/pre&gt;&lt;h3 id="graphics"&gt;グラフィック&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;解像度の改善&lt;/strong&gt;：ゲーム本来のアスペクト比2:1を保ちながら、モニターに合った解像度を設定できます。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;フルスクリーン表示の改善&lt;/strong&gt;：拡大によるぼやけを抑え、UIを鮮明に表示できるようにします。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;フレームレート制限の改善&lt;/strong&gt;：フレームレートの上限を設定したり、制限を解除したりできます。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure class="article-media article-media--standard article-media--center"&gt;
+ &lt;a class="article-media__link" href="https://akiloneus.github.io/resources/sinisistar2-heatseekar-mod/media/screenshot_menu_preview_video.png" aria-label="Open Video設定ページ。HeatSeekarが追加した解像度、フレームレート、Preserve 2:1表示比率オプションを表示 at full size"&gt;
+ &lt;img src="https://akiloneus.github.io/resources/sinisistar2-heatseekar-mod/media/screenshot_menu_preview_video.png" alt="Video設定ページ。HeatSeekarが追加した解像度、フレームレート、Preserve 2:1表示比率オプションを表示" loading="lazy" width="632" height="808"&gt;
+ &lt;/a&gt;
+ &lt;figcaption id="media-caption-1"&gt;HeatSeekarのオプションが統合されたVideo設定ページ。&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;h3 id="audio"&gt;オーディオ&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;バックグラウンド時のミュート切り替え&lt;/strong&gt;：ゲームウィンドウからフォーカスが外れると、ゲームをミュートします。（Alt-Tabで切り替えたとき、裏で流れているSistarsの喘ぎ声を周りに聞かれないように！）&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure class="article-media article-media--standard article-media--center"&gt;
+ &lt;a class="article-media__link" href="https://akiloneus.github.io/resources/sinisistar2-heatseekar-mod/media/screenshot_menu_preview_audio.png" aria-label="Open Audio設定ページ。HeatSeekarが追加したバックグラウンドミュートオプションを表示 at full size"&gt;
+ &lt;img src="https://akiloneus.github.io/resources/sinisistar2-heatseekar-mod/media/screenshot_menu_preview_audio.png" alt="Audio設定ページ。HeatSeekarが追加したバックグラウンドミュートオプションを表示" loading="lazy" width="659" height="784"&gt;
+ &lt;/a&gt;
+ &lt;figcaption id="media-caption-2"&gt;HeatSeekarのオプションが統合されたAudio設定ページ。&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;h3 id="uiux"&gt;UI・操作性&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;マウスへの直接対応&lt;/strong&gt;：マウスボタンをゲーム内の操作に直接割り当て、マウスでメニューを操作できます。（そう、キーボードでもマウスでも、片手だけでギャラリーを閲覧できるようになりました。）&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;ポートレートおよびHUDの非表示機能&lt;/strong&gt;：ポートレート非表示時は視界を広く保つため、HUDレイアウトもコンパクトモードに切り替わります。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;高解像度に設定するとAudioページの音量の数値が表示されなくなる問題を修正します。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure class="article-media article-media--standard article-media--center"&gt;
+ &lt;video controls muted loop playsinline preload="none"
+ poster="/resources/sinisistar2-heatseekar-mod/media/preview_menu_navigation-poster.png" width="1920" height="990"
+ aria-label="SiNiSistar2の設定ページでマウスによるメニュー操作を行うデモ" aria-describedby="media-caption-3"&gt;
+ &lt;source src="https://akiloneus.github.io/resources/sinisistar2-heatseekar-mod/media/preview_menu_navigation.mp4" type="video/mp4"&gt;
+ &lt;a href="https://akiloneus.github.io/resources/sinisistar2-heatseekar-mod/media/preview_menu_navigation.mp4"&gt;SiNiSistar2の設定ページでマウスによるメニュー操作を行うデモ&lt;/a&gt;
+ &lt;/video&gt;
+ &lt;figcaption id="media-caption-3"&gt;ゲームメニューでのマウス操作。&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;figure class="article-media article-media--standard article-media--center"&gt;
+ &lt;a class="article-media__link" href="https://akiloneus.github.io/resources/sinisistar2-heatseekar-mod/media/screenshot_preview_hide_portrait.jpg" aria-label="Open ポートレートを非表示にし、HUDをコンパクトモードに切り替えたゲーム画面。ステータスリングとテキストのみ表示 at full size"&gt;
+ &lt;img src="https://akiloneus.github.io/resources/sinisistar2-heatseekar-mod/media/screenshot_preview_hide_portrait.jpg" alt="ポートレートを非表示にし、HUDをコンパクトモードに切り替えたゲーム画面。ステータスリングとテキストのみ表示" loading="lazy" width="1920" height="960"&gt;
+ &lt;/a&gt;
+ &lt;figcaption id="media-caption-4"&gt;ポートレート非表示時のコンパクトHUDレイアウト。&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;h3 id="gameplay"&gt;ゲームプレイ&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Exploding Arrow Magicの別の発動方法&lt;/strong&gt;：Shoot Magicで狙いを定めている間にAttackを押すことで、Exploding Arrow Magicを発動できます。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;キャラクターのマウス照準&lt;/strong&gt;：マウスで攻撃方向やShoot Magicの照準方向を操作できるチート機能です（使用は非推奨、初期設定では無効）。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;figure class="article-media article-media--standard article-media--center"&gt;
+ &lt;video controls muted loop playsinline preload="none"
+ poster="/resources/sinisistar2-heatseekar-mod/media/preview_mouse_aiming-poster.png" width="1322" height="938"
+ aria-label="マウス照準のデモ：キャラクターの攻撃方向と魔法の方向がマウスカーソルに追従する" aria-describedby="media-caption-5"&gt;
+ &lt;source src="https://akiloneus.github.io/resources/sinisistar2-heatseekar-mod/media/preview_mouse_aiming.mp4" type="video/mp4"&gt;
+ &lt;a href="https://akiloneus.github.io/resources/sinisistar2-heatseekar-mod/media/preview_mouse_aiming.mp4"&gt;マウス照準のデモ：キャラクターの攻撃方向と魔法の方向がマウスカーソルに追従する&lt;/a&gt;
+ &lt;/video&gt;
+ &lt;figcaption id="media-caption-5"&gt;マウス照準（チート機能、初期設定では無効）。&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;h2 id="download"&gt;ダウンロード&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://github.com/akiloneus/SiNiSistar2-HeatSeekar/releases/latest"&gt;&lt;strong&gt;HeatSeekarの最新リリース&lt;/strong&gt;&lt;/a&gt;をダウンロードできます。&lt;strong&gt;Windows x64&lt;/strong&gt;向けです。SiNiSistar2 &lt;strong&gt;1.2.1&lt;/strong&gt;と&lt;strong&gt;1.3.1&lt;/strong&gt;でテストしています。&lt;/p&gt;</description></item></channel></rss>
